@@ -10,6 +10,8 @@
 
 p {
     margin-bottom: 1em;
+    /* the skin's optimizeLegibility makes wkhtmltopdf emit ligatures and split bold words in the PDF text */
+    text-rendering: optimizeSpeed;
 }
 
 ul > li p {
