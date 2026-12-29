@@ -5,9 +5,9 @@
 :icons:
 :notitle:
 
-= Resume
+= Lenny Primak - CTO / Lead Developer / Architect
 
-[cols="2a,7a", frame=none]
+[.bands, cols="2a,7a", frame=none]
 |===
 | [.banner]
 [.big]*Lenny Primak* +
@@ -15,8 +15,11 @@ CTO / Lead Developer / Architect
 | Experienced CTO, Software Architect and Lead Developer.
 Innovator with Four granted US patents. Self-motivated and hard-working.
 
+|
+[.band]
+--
 // tag::contact[]
-| [.big]*Contact*
+[.big]*Contact*
 
 *Address* +
 3000 Summit Blvd, +
@@ -28,17 +31,9 @@ Lincoln, NE 68502
 *E-mail*
 lenny@hope.nyc.ny.us
 // end::contact[]
-
-// tag::objective[]
-| [.big]*Objective*
-
-To find a position that utilizes my software architecture, design and development skills to create software that is scalable, maintainable and fully benefits the user,
-// end::objective[]
-
-*Please Note:* If your selection process includes online coding assessments such as HackerRank or LeetCode, please refrain from contacting me. These assessments do not accurately represent my expertise in real-world software development and architecture.
+--
 
 // tag::skills[]
-.10+|
 [.big]*Skills*
 
 Linux
@@ -111,27 +106,43 @@ WebLogic
 
 Cloud
 
-// end:skills[]
+// end::skills[]
+
+|
+[.band]
+--
+// tag::objective[]
+[.big]*Objective*
+
+To find a position that utilizes my software architecture, design and development skills to create software that is scalable, maintainable and fully benefits the user,
+// end::objective[]
+
+*Please Note:* If your selection process includes online coding assessments such as HackerRank or LeetCode, please refrain from contacting me. These assessments do not accurately represent my expertise in real-world software development and architecture.
+
+--
 
 // tag::summary[]
-| [.big]*Summary*
+[.big]*Summary*
 
 Very Strong Java, C/C++, Groovy, Architecture/Object Oriented and Functional Design. Specializing in High-Performance, UNIX & Kernel Programming, Internet Tools, Development, Documentation and team-based project support for 99.999% uptime and massively scalable server software. Experienced in Software Components, APIs, Design Pattern application and mining, software refactoring for re-use, performance improvement, framework and programming tooling application and development. Design and development of components and applications that easily integrate with existing frameworks and interoperate with GUIs, Databases and Networks transparently and are documented using tools such as AsciiDoc and Markdown.
-// end:summary[]
+// end::summary[]
 
+[.band]
+--
 // tag::software[]
-| [.big]*Software*
+[.big]*Software*
 
 Linux, MacOS X, UNIX C/C++, Java and Java/Jakarta EE , Docker / Kubernetes, Ansible, Windows, Applications, EJB/Swing / JavaFX/Beans/Rest Services, JNI/JNA, Payara / GlassFish, WebLogic, WebSphere, Oracle, Sybase, Internet Tools (in-depth, kernel level TCP/IP), WWW, HTML5, HTTP, XML / YAML / JSON, DevOps (Jenkins, Ansible, Docker, Kubernetes)
-// end::software
+// end::software[]
+--
 
-| [.big]*Work History*
+[.big]*Work History*
 
-[cols="1a,3a", frame=none, grid=none, separator=!]
+[.wide, cols="1a", frame=none, grid=none, separator=!]
 !===
 // tag::flowlogix[]
-! 2002-Present ! *President & Software Architect* +
-Flow Logix, Inc
+! *President & Software Architect* +
+Flow Logix, Inc, 2002 - Present
 
 - Contributed to Payara Server (Java EE Application Server derived from GlassFish), And other Open Source projects at Eclipse Foundation, 
 - Implemented rolling upgrades of applications to improve uptime for customers.
@@ -142,19 +153,19 @@ Flow Logix, Inc
 - Technologies used are Java (version 6-16), Project Loom, JMS / YAML/ JSON, Ansible and AWS / Docker / Kubernetes
 - Contributed to numerous OSS projects
 - Spearheaded an end-to-end software solution for a Transportation/Logistics Company.
-- Gathered user stories (over 1000) and tranlsated them into usable, maintainable code.
+- Gathered user stories (over 1000) and translated them into usable, maintainable code.
 // end::flowlogix[]
 
 // tag::expressjet[]
-! 2007 - 2020 ! *Commercial Airline Pilot* +
-ExpressJet Airlines, United Express
+! *Commercial Airline Pilot* +
+ExpressJet Airlines, United Express, 2007 - 2020
 
 Full-time commercial airline pilot
 // end::expressjet[]
 
 // tag::warpsolutions[]
-! 1999-2002 ! *President & Chief Technology Officer* +
-WARP Solutions, Inc
+! *President & Chief Technology Officer* +
+WARP Solutions, Inc, 1999 - 2002
 
 - Managed a development team of 40 people, including teams in the USA, Russia and India.
 - Invented, Designed & Developed the Patented WARP Load Balancer application, including Kernel-level, TCP/IP driver needed to intercept requests and redirect them to the least loaded server. The kernel driver is multi-threaded, common-code multi-platform driver that runs on Linux, Windows, and MacOS X.
@@ -164,8 +175,7 @@ WARP Solutions, Inc
 // end::warpsolutions[]
 
 // tag::bearstearns[]
-! 1998-1999
-! .*Sr. Architecture Consultant* +
+! .*Sr. Architecture Consultant*, 1998 - 1999
 [%collapsible]
 ====
 Bear Stearns
@@ -177,10 +187,10 @@ Bear Stearns
 // end::bearstearns[]
 
 // tag::previous-experience[]
-! 1989-1998 ! .*Sr. Architecture Consultant* +
+! .*Sr. Architecture Consultant*, 1989 - 1998
 [%collapsible]
 ====
-Worked for Wall Street Investment Banks, including JPMorgan Chase, Deusche Bank, Merrill Lynch and others. Specialized in Real-Time trading systems, worked on correctly architecting and improving performance of the Bank's real-time trading platforms.
+Worked for Wall Street Investment Banks, including JPMorgan Chase, Deutsche Bank, Merrill Lynch and others. Specialized in Real-Time trading systems, worked on correctly architecting and improving performance of the Bank's real-time trading platforms.
 ====
 // end::previous-experience[]
 !===
