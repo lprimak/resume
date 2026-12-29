@@ -153,7 +153,7 @@ Flow Logix, Inc, 2002 - Present
 - Technologies used are Java (version 6-16), Project Loom, JMS / YAML/ JSON, Ansible and AWS / Docker / Kubernetes
 - Contributed to numerous OSS projects
 - Spearheaded an end-to-end software solution for a Transportation/Logistics Company.
-- Gathered user stories (over 1000) and tranlsated them into usable, maintainable code.
+- Gathered user stories (over 1000) and translated them into usable, maintainable code.
 // end::flowlogix[]
 
 // tag::expressjet[]
@@ -190,7 +190,7 @@ Bear Stearns
 ! .*Sr. Architecture Consultant*, 1989 - 1998
 [%collapsible]
 ====
-Worked for Wall Street Investment Banks, including JPMorgan Chase, Deusche Bank, Merrill Lynch and others. Specialized in Real-Time trading systems, worked on correctly architecting and improving performance of the Bank's real-time trading platforms.
+Worked for Wall Street Investment Banks, including JPMorgan Chase, Deutsche Bank, Merrill Lynch and others. Specialized in Real-Time trading systems, worked on correctly architecting and improving performance of the Bank's real-time trading platforms.
 ====
 // end::previous-experience[]
 !===
