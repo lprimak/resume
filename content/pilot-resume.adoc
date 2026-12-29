@@ -22,16 +22,29 @@ include::resume.adoc[tag=contact]
 
 [.big]*Skills*
 
-Safety Management
+Safety Management (SMS)
 
-Airplane Multi Engine Land (ATP)
+Flight Planning and Dispatch
 
-Airplane Single Engine Land (ATP)
+Weight and Balance / Performance
 
-Certificated Flight Instructor (ASEL)
+Crew Resource Management (CRM)
 
-Rotorcraft-Helicopter +
-(Private Privileges)
+IFR / All-Weather Operations
+
+RVSM Operations
+
+International (Canada, Mexico)
+
+Mountain Airport Operations
+
+Part 121 and Part 135 Operations
+
+Glass Cockpit / FMS
+
+Flight Instruction (CFI)
+
+Helicopter (Rotorcraft)
 
 |
 [.band]
