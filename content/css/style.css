@@ -19,3 +19,32 @@ ul > li p {
 table {
     margin-bottom: .1em;
 }
+
+table.wide {
+    width: 100%;
+}
+
+/* section bands: the skin's row striping, applied per section instead of per table row */
+table.bands > tbody > tr {
+    background: none;
+}
+
+.band {
+    background: #f9f9f9;
+    margin: 0 -0.625em;
+    padding: 0.5625em 0.625em;
+}
+
+td > .content > .band:first-child {
+    margin-top: -0.5625em;
+}
+
+.band + * {
+    margin-top: 0.5625em;
+}
+
+.band > .content > :last-child,
+.band > .content > :last-child > ul,
+.band > .content > :last-child > table {
+    margin-bottom: 0;
+}

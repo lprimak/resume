@@ -5,25 +5,21 @@
 :icons:
 :notitle:
 
-= Resume
+= Lenny Primak - Professional Pilot
 
-[cols="5a,12a", frame=none]
+[.bands, cols="5a,12a", frame=none]
 |===
 | [.banner]
 [.big]*Lenny Primak* +
 Professional Pilot
 | With over twenty years experience as a pilot, I strive to have a safe, varied, and challenging learning experience for every one of my logged hours. No single hour needs to be the same as any other. My priority is to enhance safety, on-time performance and customer satisfaction.
 
+|
+[.band]
+--
 include::resume.adoc[tag=contact]
-| [.big]*Certificates and Ratings*
+--
 
-- Airline Transport Pilot Certificate (Single and Multi-Engine Land)
-- First Class Medical Certificate (Issued in 2025)
-- Certificated Flight Instructor – ASEL (CFI)
-- Rotorcraft-Helicopter (Private Privileges)
-- FCC Radio Operator's License
-
-.10+|
 [.big]*Skills*
 
 Safety Management
@@ -37,53 +33,73 @@ Certificated Flight Instructor (ASEL)
 Rotorcraft-Helicopter +
 (Private Privileges)
 
-| [.big]*Flight Hours*
+|
+[.band]
+--
+[.big]*Certificates and Ratings*
 
-- 8600 hours total flight time, 2000 hours Jet PIC, 8000 hours multi engine, 1000 actual instrument, 8400 cross country, 7500 hours glass cockpit, 750 single engine, 2500 night, 100 simulated instrument, 100 helicopter, 2800 PIC, 1165 instrument approaches
-- Aircraft Flown: EMB-145, EMB-135, CE-560, PA30, C172, PA28, C177RG, PA30, DA40, MO20, 300CB, PA28R, C182, PA44, PA34, R22
+- Airline Transport Pilot Certificate (Single and Multi-Engine Land)
+- Type Ratings: EMB-145, CE-500
+- First Class Medical Certificate (Issued in 2026)
+- Certificated Flight Instructor – ASEL (CFI)
+- Rotorcraft-Helicopter (Private Privileges)
+- FCC Radio Operator's License
+--
 
-| [.big]*Work History*
+[.big]*Flight Hours*
 
-[cols="1a,3a", frame=none, grid=none, separator=!]
+- Total Time: 8,600 hours
+- PIC: 2,800; Jet PIC: 2,000; SIC: 5,700
+- Turbine: 7,700; Multi-Engine: 7,850; Single-Engine: 750; Helicopter: 100
+- Cross Country: 8,400; Night: 2,450; Glass Cockpit: 7,500
+- Instrument: 990 actual; 80 simulated; 1,165 approaches
+- Safety Record: no accidents, incidents or violations
+- Aircraft Flown: EMB-145, EMB-135, CE-560, PA30, C172, PA28, C177RG, DA40, MO20, 300CB, PA28R, C182, PA44, PA34, R22
+
+[.band]
+--
+[.big]*Work History*
+
+[.wide, cols="1a", frame=none, grid=none, separator=!]
 !===
-! July 2021- +
-Jan 2026 ! *Part 135 Charter Pilot / Captain* +
-Silverhawk Aviation, Inc
+! *Part 135 Charter Pilot / Captain* +
+Silverhawk Aviation, Inc, Jul 2021 - Jan 2026
 
 Aircraft Flown: Citation 560 (Encore/Ultra/V)
 
-- Prepared all flight plans
-- Ensured safety of flight for all operations assigned to me
+- On-demand charter across the USA, Canada and Mexico
+- RVSM and mountain airports, including ASE and EGE
+- Planned own flights: routing, fuel, weight and balance
 
-! June 2007- +
-Sept 2020 ! *Part 121 Air Carrier Pilot* +
-ExpressJet Airlines, Inc
+! *Part 121 Air Carrier Pilot* +
+ExpressJet Airlines, Inc (United Express), Jun 2007 - Sep 2020
 
 Aircraft Flown: EMB-145, EMB-135
 
-- Performed Pilot duties to the best of my ability.
-- Assisted the Captain in all aspects of aircraft operation.
-- Maintained safety and scheduled operation while gaining valuable flight experience.
+- Scheduled service across the USA, Canada and Mexico
+- Major hubs in all weather and mountain airports in Mexico
+- RVSM two-pilot crew operations using CRM and SOPs
 
-! 1989-Present ! *Technology Executive / CTO* +
-Flow Logix, Inc
+! *Technology Executive / CTO* +
+Flow Logix, Inc, 1989 - Present
 
 - Developed and managed software projects.
 - Consulted for various financial and software companies.
 - Achieved numerous patents.
 !===
-| [.big]*Education*
+--
 
-[cols="1a,3a", frame=none, grid=none, separator=!]
-!===
-! Jan 2006- +
-Mar 2006 ! Century Air – Multi Engine Simulator Training Course
+[.big]*Education*
 
-! 1979-1987 ! Music and Arts School for the Gifted - Kyiv, Ukraine
-!===
+- Century Air – Multi Engine Simulator Training Course, Jan 2006 - Mar 2006
+- Music and Arts School for the Gifted, Kyiv, Ukraine, 1979 - 1987
 
-| [.big]*Volunteer*
+[.band]
+--
+[.big]*Volunteer*
 
+- Safety Officer, Great Plains Flying Club (current)
 - Helped build and maintain nature-based playgrounds for children
 - Designed software for numerous non-profits
+--
 |===
